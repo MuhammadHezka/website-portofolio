@@ -11,7 +11,7 @@ export function AboutSection() {
           <GlassCard className="p-4">
             <div className="relative aspect-[4/5] overflow-hidden rounded-[20px]">
               <Image
-                src="/images/project.jpeg"
+                src="/images/hez-about.jpeg"
                 alt="Workspace and collaboration"
                 fill
                 sizes="(max-width: 1024px) 90vw, 480px"
@@ -24,14 +24,16 @@ export function AboutSection() {
           <Reveal>
             <p className="section-eyebrow">About</p>
             <h2 className="section-title text-balance">
-              Engineering with taste, clarity, and patience.
+              Engineering with adaptability, curiosity, and purpose.
             </h2>
           </Reveal>
           <Reveal delay={0.12}>
             <p className="body-copy mt-8">
-              Saya senang membangun produk yang terasa tenang saat digunakan:
-              struktur backend yang rapi, interface yang bersih, dan AI workflow
-              yang benar-benar membantu pekerjaan manusia.
+             I’m someone who adapts quickly, enjoys working with different people, and believes that good work is rarely built alone.
+             My background combines software development, database management, and everyday digital workflows. 
+             I work with technologies such as PHP, Laravel, Java, SQL, MySQL, PostgreSQL, and other tools to build useful and reliable software. 
+             I’m also comfortable with Microsoft Office, especially Excel and Word, and understand the practical side of office work and
+             information management.
             </p>
           </Reveal>
           <div className="mt-12 grid grid-cols-2 gap-4 md:gap-6">

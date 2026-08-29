@@ -16,8 +16,7 @@ export function ContactSection() {
                 Let&apos;s build something precise.
               </h2>
               <p className="body-copy mt-8">
-                Ceritakan ide, masalah, atau produk yang ingin kamu bangun. Saya akan bantu mengubahnya menjadi sistem yang jelas.
-              </p>
+                Tell me the idea, problem, or product you want to build. I'll help turn it into a clear system.</p>
               <div className="mt-8 flex flex-wrap gap-3">
                 {socials.map((social) => {
                   const Icon = social.icon;
@@ -36,9 +35,9 @@ export function ContactSection() {
             </div>
             <form className="space-y-4">
               {/* Form ini masih static; sambungkan ke API route atau form service saat deploy. */}
-              <input className="w-full rounded-[20px] border border-line bg-foreground/5 px-5 py-4 text-base text-foreground outline-none transition duration-[250ms] placeholder:text-muted focus:border-accent" placeholder="Nama" />
+              <input className="w-full rounded-[20px] border border-line bg-foreground/5 px-5 py-4 text-base text-foreground outline-none transition duration-[250ms] placeholder:text-muted focus:border-accent" placeholder="Name" />
               <input className="w-full rounded-[20px] border border-line bg-foreground/5 px-5 py-4 text-base text-foreground outline-none transition duration-[250ms] placeholder:text-muted focus:border-accent" placeholder="Email" type="email" />
-              <textarea className="min-h-40 w-full resize-none rounded-[20px] border border-line bg-foreground/5 px-5 py-4 text-base text-foreground outline-none transition duration-[250ms] placeholder:text-muted focus:border-accent" placeholder="Project atau pesan" />
+              <textarea className="min-h-40 w-full resize-none rounded-[20px] border border-line bg-foreground/5 px-5 py-4 text-base text-foreground outline-none transition duration-[250ms] placeholder:text-muted focus:border-accent" placeholder="Project or message" />
               <Button className="w-full" type="button">
                 Send Message <Send size={18} />
               </Button>

@@ -173,7 +173,7 @@ body {
 
 @media (max-width: 640px) {
   body {
-    padding-bottom: 96px;
+    padding-bottom: max(96px, calc(84px + env(safe-area-inset-bottom)));
   }
 
   .section-shell {

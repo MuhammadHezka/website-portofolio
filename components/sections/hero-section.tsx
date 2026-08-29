@@ -43,7 +43,7 @@ export function HeroSection() {
           >
             <span>Software Engineer</span>
             <span className="text-line">/</span>
-            <span>AI Engineer</span>
+            <span>Data Engineer</span>
             <span className="text-line">/</span>
             <span>Problem Solver</span>
           </motion.div>
@@ -53,7 +53,8 @@ export function HeroSection() {
             transition={{ duration: 0.9, delay: 0.28 }}
             className="body-copy mt-8 text-balance"
           >
-            Saya membangun software, AI automation, dan pengalaman digital yang berkesan.
+            I build software, manage databases, and turn ideas into practical digital solutions.
+             Experienced with Microsoft Office, Excel, Word, and everyday office workflows
           </motion.p>
           <motion.div
             initial={{ opacity: 0, y: 18 }}
@@ -77,7 +78,7 @@ export function HeroSection() {
         <GlassCard className="mx-auto w-full max-w-[420px] p-4">
           <div className="relative aspect-[4/5] overflow-hidden rounded-[20px]">
             <Image
-              src="/images/profilenew.jpeg"
+              src="/images/hez-profile.jpeg"
               alt="Portrait placeholder for Muhammad Hezka"
               fill
               priority
